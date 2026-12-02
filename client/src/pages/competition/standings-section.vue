@@ -27,7 +27,7 @@ import { computed } from 'vue';
 import { storeToRefs } from 'pinia';
 import { useTeamsStore } from '@/stores/teams';
 
-import teamInformation from './components/team-information.vue';
+import teamInformation from './standings/team-information.vue';
 
 const teamsStore = useTeamsStore();
 const { isLoading: isLoadingTeams, teams } = storeToRefs(teamsStore);

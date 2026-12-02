@@ -1,11 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-import CompetitionView from '@/pages/competition/index.vue'
+import CompetitionPage from '@/pages/competition-page.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
-    { path: '/', component: CompetitionView }
+    { path: '/', component: CompetitionPage }
   ],
 })
 
