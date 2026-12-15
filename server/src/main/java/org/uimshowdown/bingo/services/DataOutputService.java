@@ -566,7 +566,7 @@ public class DataOutputService {
         List<Object> titleRow = new ArrayList<Object>();
         titleRow.add("challenge");
         titleRow.add("players");
-        titleRow.add("time");
+        titleRow.add("time/points");
         rows.add(titleRow);
         
         // Add leaderboard
