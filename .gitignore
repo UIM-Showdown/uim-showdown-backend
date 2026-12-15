@@ -26,7 +26,7 @@ hs_err_pid*
 target/
 
 # Property files
-src/main/resources/application.yml
+server/src/main/resources/application.yml
 
 # Code editor files
 .vscode/
@@ -35,4 +35,4 @@ src/main/resources/application.yml
 .settings/
 
 # Auth files
-src/main/resources/google-creds.json
+server/src/main/resources/google-creds.json
